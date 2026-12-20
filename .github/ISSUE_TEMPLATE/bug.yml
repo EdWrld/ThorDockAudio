@@ -1,0 +1,30 @@
+name: Helper problem
+description: Report a crash, missing audio, or unexpected behavior.
+title: "[Bug] "
+body:
+  - type: input
+    id: setup
+    attributes:
+      label: App version, firmware and setup
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Include the order you launched apps, docked or changed audio outputs.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected and actual behavior
+      description: Does disabling monitoring change anything?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Optional filtered log
+      description: Only share ThorDockAudio messages. Remove device IDs, network addresses, accounts and personal data.
+      render: text

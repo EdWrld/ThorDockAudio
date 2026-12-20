@@ -1,0 +1,23 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'local.thor.dockaudio'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'local.thor.dockaudio'
+        minSdk 29
+        targetSdk 34
+        versionCode 2
+        versionName '1.0.0-rc1'
+    }
+    buildTypes {
+        debug { applicationIdSuffix '.debug' }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies { testImplementation 'junit:junit:4.13.2' }

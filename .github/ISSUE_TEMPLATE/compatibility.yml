@@ -1,0 +1,26 @@
+name: Dock compatibility
+description: Share which combinations work or fail, including successful tests.
+title: "[Compatibility] "
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Handheld, Android version and firmware
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Dock, TV or monitor, and sound system
+      description: Include adapters and whether you use TV speakers, ARC or a receiver.
+  - type: input
+    id: version
+    attributes:
+      label: Helper version and affected apps
+  - type: textarea
+    id: results
+    attributes:
+      label: What changed?
+      description: Compare monitoring off and on, then undock and reconnect. Include the notification state. Omit personal details.
+    validations:
+      required: true
