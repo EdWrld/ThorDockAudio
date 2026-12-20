@@ -14,6 +14,26 @@ Thor Dock Audio starts that silent stream when Android detects HDMI and releases
 
 *Android 13 emulator screenshots. The prototype was tested on one physical Thor. The release candidate still needs an on-device retest.*
 
+## Before we announce v1.0.0
+
+The source is public. The prototype restored TV audio on one Thor, including after reconnecting the dock. The release candidate passed automated and Android 13 emulator checks. **The signed APK will follow after hardware validation.**
+
+### Test the release candidate on the Thor
+
+- [ ] Upgrade from the prototype. With YouTube closed, compare Cocoon music, menu effects and Asterwake game audio with monitoring off and on.
+- [ ] Complete five dock and undock cycles. Start games both before and after docking, then check sleep, wake and the return to Cocoon.
+- [ ] Reboot docked and undocked. Confirm monitoring resumes after unlock when enabled and stays off after disabling it from the notification.
+- [ ] Switch to Bluetooth or a headset and back to HDMI. Check that volume and output selection are preserved.
+- [ ] Play a longer session and try another game or emulator. Compare CPU, memory and battery use with monitoring off and on under matching conditions.
+- [ ] Record the firmware, dock, TV, receiver and results in the [test record](docs/testing.md). Try a second display if available and document any compatibility gaps.
+
+### Prepare the release and announcement
+
+- [ ] Fix regressions, rerun the affected tests and update the [release notes](docs/release-notes.md) with verified results and known limitations.
+- [ ] Build and sign v1.0.0, verify the certificate, and test both a clean install and an upgrade. Follow the [release checklist](docs/maintainers.md).
+- [ ] Publish the signed APK, source ZIP and checksums on GitHub Releases. Verify the downloads and link them from this README.
+- [ ] Record a short before-and-after demo, including a reconnect. Prepare the X, Reddit and Discord posts with the release link and a request for compatibility reports.
+
 ## Is this for my problem?
 
 Try it if docked video works, games are audible on the handheld, and some media plays normally on your TV. If every app is silent, first check the TV input, audio output selection, dock and HDMI media volume. If everything already works, leave monitoring off.
